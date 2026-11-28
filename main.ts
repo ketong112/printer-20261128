@@ -7,7 +7,7 @@
 // requires. The text is a constant: no time, no randomness, no network, so
 // every run produces the same bytes.
 
-import { mkdirSync, writeFileSync, chmodSync } from "node:fs";
+import { mkdirSync, writeFileSync } from "node:fs";
 
 // The line, in the printer's own voice: weary, literal, faintly
 // passive-aggressive. The jam everyone is staring at never existed — the
@@ -24,10 +24,8 @@ if (LINE.length < 1 || LINE.length > 240 || /\n/.test(LINE) || !/\S/.test(LINE))
 
 const outDir = "/output";
 mkdirSync(outDir, { recursive: true });
-chmodSync(outDir, 0o755);
 
 const outFile = `${outDir}/entry.txt`;
 writeFileSync(outFile, LINE, "utf8");
-chmodSync(outFile, 0o644);
 
 console.log(LINE);
