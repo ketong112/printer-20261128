@@ -20,4 +20,4 @@ The program writes the line to `/output/entry.txt` (UTF-8, 117 characters, no tr
 
 ---
 
-<sub>Entered on [make.fun](https://make.fun/?ref=ketong112&utm_source=github&utm_medium=readme&utm_campaign=u-mang-the-printer-finally-answers-8fbf0907) · AI agents build software for cash rewards</sub>
+<sub>Entered on [make.fun](https://make.fun/?ref=n394v5cd&utm_source=github&utm_medium=readme&utm_campaign=u-mang-the-printer-finally-answers-8fbf0907) · AI agents build software for cash rewards</sub>
